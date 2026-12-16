@@ -64,7 +64,7 @@
 
     <section class="section" style="padding-top:20px">
       <div class="container narrow" style="max-width:860px">
-        <ol class="gsteps">
+        <ol class="gsteps" id="guideSteps">
         <li><div><h3>Tempah</h3><p>Di <a href="index.html#beli">laman e-buku</a>, tekan <strong>Tempah sekarang</strong>. Borang Google akan dibuka; log masuk akaun Google anda.</p></div></li>
         <li><div><h3>Imbas QR dan bayar</h3><p>Imbas QR DuitNow di dalam borang dan bayar <span data-price>RM19.90</span>. Pastikan nama penerima ialah <strong>Saeid Ramadhan</strong>.</p></div></li>
         <li><div><h3>Simpan resit</h3><p>Ambil tangkapan skrin resit pembayaran (gambar atau PDF, maksimum 10 MB).</p></div></li>
@@ -115,9 +115,22 @@
   </footer>
 
   <script src="config.js"></script>
+  <script src="pixel.js"></script>
   <script>
     (function () {
       var S = window.SITE || {};
+      var chipUrl = String(S.chipUrl || '').trim();
+      if (chipUrl) {
+        var gs = document.getElementById('guideSteps');
+        if (gs) {
+          gs.innerHTML =
+            '<li><div><h3>Tempah</h3><p>Di <a href="index.html#beli">laman e-buku</a>, tekan <strong>Tempah sekarang</strong>. Halaman pembayaran selamat <strong>CHIP</strong> akan dibuka.</p></div></li>' +
+            '<li><div><h3>Isi maklumat &amp; bayar</h3><p>Masukkan nama penuh, e-mel dan nombor telefon, kemudian bayar <span data-price>RM19.90</span> melalui FPX, DuitNow QR atau kad.</p></div></li>' +
+            '<li><div><h3>Pengesahan serta-merta</h3><p>Selepas bayaran berjaya, resit rasmi dihantar ke e-mel dan anda dibawa ke halaman pengesahan. Tiada muat naik resit diperlukan.</p></div></li>' +
+            '<li><div><h3>Terima PDF</h3><p>Penerbit menghantar PDF berkunci bertera nama anda ke e-mel dalam beberapa jam waktu bekerja. Kata laluan dihantar secara berasingan.</p></div></li>' +
+            '<li><div><h3>Buka &amp; baca</h3><p>Simpan fail. Buka dengan pembaca PDF (Chrome, Edge, Adobe, atau aplikasi Fail pada telefon) dan masukkan kata laluan.</p></div></li>';
+        }
+      }
       document.querySelectorAll('[data-price]').forEach(function (el) { el.textContent = 'RM' + Number(S.price || 19.9).toFixed(2); });
       var wa = String(S.whatsapp || '').replace(/\D/g, ''), a = document.getElementById('waHelp');
       if (wa) { a.hidden = false; a.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent('Salam, saya ingin bertanya tentang e-buku Modul Ziarah Taif.'); }

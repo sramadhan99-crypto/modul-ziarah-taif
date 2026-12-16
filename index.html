@@ -213,7 +213,7 @@
         <div class="reveal">
           <span class="eyebrow light">Tempahan</span>
           <h2 class="title light">Dapatkan e-Buku anda</h2>
-          <ol class="steps">
+          <ol class="steps" id="buySteps">
             <li><b>Tekan Tempah</b><span>Borang tempahan (Google Form) akan dibuka.</span></li>
             <li><b>Imbas QR dan bayar</b><span>Bayar melalui QR DuitNow, kemudian simpan tangkapan skrin resit.</span></li>
             <li><b>Lampirkan resit</b><span>Isi nama, e-mel dan telefon, muat naik resit, lalu hantar.</span></li>
@@ -224,7 +224,7 @@
         </div>
         <div class="order-card reveal">
           <div class="order-price"><span>e-Buku PDF</span><strong data-price>RM19.90</strong></div>
-          <p class="note">Bayaran melalui QR bank. Borang meminta anda log masuk akaun Google untuk memuat naik resit.</p>
+          <p class="note" id="payNote">Bayaran melalui QR bank. Borang meminta anda log masuk akaun Google untuk memuat naik resit.</p>
           <a class="btn btn-gold btn-block" id="orderBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSczOs4Gl9hJjvYUMNujJ6Lb3liMD4TDM6TL_Uioyb_p4kY5yQ/viewform" target="_blank" rel="noopener">Tempah sekarang</a>
           <a class="btn btn-ghost btn-block" href="Modul_Ziarah_Taif_SAMPEL_PERCUMA.pdf" target="_blank" rel="noopener">Baca sampel percuma (10 halaman, PDF)</a>
           <p class="note">Dengan menempah, anda bersetuju bahawa e-buku ini untuk kegunaan peribadi, bertera nama anda, dan tidak boleh dikongsi atau dijual semula. Lihat <a href="terma.html" target="_blank" rel="noopener">Terma &amp; Privasi</a>.</p>
@@ -258,6 +258,7 @@
   <dialog id="zoom" class="zoom"><button type="button" class="zoom-close" id="zoomClose" aria-label="Tutup">&times;</button><img id="zoomImg" alt=""></dialog>
 
   <script src="config.js"></script>
+  <script src="pixel.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

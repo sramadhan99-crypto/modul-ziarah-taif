@@ -76,9 +76,36 @@
   $('#zoomClose').addEventListener('click', function () { dlg.close(); });
   dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
 
-  /* ---- tempahan: Google Form (alamat boleh diubah dalam config.js) ---- */
+  /* ---- tempahan: CHIP Payment Link (atau sandaran Google Form) ---- */
   var orderBtn = $('#orderBtn');
-  if (orderBtn && S.formUrl) orderBtn.href = S.formUrl;
+  var chipUrl = String(S.chipUrl || '').trim();
+  if (orderBtn) {
+    if (chipUrl) {
+      orderBtn.href = chipUrl;
+      var buySteps = $('#buySteps');
+      if (buySteps) {
+        buySteps.innerHTML =
+          '<li><b>Tekan Tempah</b><span>Halaman pembayaran selamat CHIP akan dibuka.</span></li>' +
+          '<li><b>Isi maklumat &amp; bayar</b><span>Masukkan nama, e-mel dan telefon, lalu bayar melalui FPX, DuitNow QR atau kad.</span></li>' +
+          '<li><b>Pengesahan automatik</b><span>Bayaran disahkan serta-merta dan anda akan dibawa ke halaman pengesahan.</span></li>' +
+          '<li><b>Terima PDF di e-mel</b><span>PDF berkata laluan yang bertera nama anda dihantar ke e-mel dalam masa beberapa jam waktu bekerja.</span></li>';
+      }
+      var payNote = $('#payNote');
+      if (payNote) {
+        payNote.textContent = 'Bayaran selamat melalui CHIP (FPX, DuitNow QR & Kad). Tiada muat naik resit diperlukan.';
+      }
+    } else if (S.formUrl) {
+      orderBtn.href = S.formUrl;
+    }
+
+    orderBtn.addEventListener('click', function () {
+      if (window.TAIF_PIXEL) window.TAIF_PIXEL.track('InitiateCheckout');
+    });
+  }
+
+  /* ---- Meta Pixel: ViewContent pada laman utama ---- */
+  if (window.TAIF_PIXEL) window.TAIF_PIXEL.track('ViewContent');
+
   var wa = String(S.whatsapp || '').replace(/\D/g, ''), note = $('#contactNote');
   if (wa && note) {
     note.hidden = false;

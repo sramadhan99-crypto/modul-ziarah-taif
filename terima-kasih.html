@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ms" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Terima Kasih | Modul Ziarah Taif</title>
+  <meta name="description" content="Pengesahan tempahan e-buku Modul Ziarah Taif.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0d3a2d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23103f31' d='M20 0 26 6H34V14L40 20 34 26V34H26L20 40 14 34H6V26L0 20 6 14V6H14Z'/%3E%3Cpath fill='%23d4bb7e' d='M20 10 30 20 20 30 10 20Z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .ty-wrap{padding:calc(var(--nav-height) + 56px) 0 80px;background:radial-gradient(900px 460px at 50% 0%,#dcc48b22,transparent 65%)}
+    .ty-card{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:clamp(28px,5vw,48px);box-shadow:var(--shadow);max-width:760px;margin:0 auto}
+    .ty-icon{width:68px;height:68px;border-radius:50%;background:var(--forest);color:var(--gold-soft);border:2px solid var(--gold-soft);display:grid;place-items:center;margin-bottom:20px}
+    .ty-icon svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+    .ty-card h1{font:500 clamp(38px,6vw,60px)/1.05 var(--font-heading);margin:10px 0 14px}
+    .ty-lead{color:var(--text-soft);font-size:15.5px;margin:0 0 28px;max-width:58ch}
+    .ty-steps{list-style:none;counter-reset:t;margin:0 0 28px;padding:0;display:grid;gap:12px}
+    .ty-steps li{counter-increment:t;display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:16px 18px}
+    .ty-steps li::before{content:counter(t);width:36px;height:36px;border-radius:50%;background:var(--forest);color:var(--gold-soft);display:grid;place-items:center;font:600 18px var(--font-heading);border:1px solid var(--gold-soft)}
+    .ty-steps b{display:block;font-size:14.5px;margin-bottom:2px}
+    .ty-steps span{font-size:13.5px;color:var(--text-soft)}
+    .ty-actions{display:flex;flex-wrap:wrap;gap:12px}
+    @media (max-width:640px){.ty-actions .btn{width:100%}}
+  </style>
+  <script>
+    (function(){try{var t=localStorage.getItem('taif-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}})();
+  </script>
+</head>
+<body>
+  <header class="site-header is-scrolled">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Kembali ke laman utama">
+        <span class="brand-mark"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 2 26 8H32V14L38 20 32 26V32H26L20 38 14 32H8V26L2 20 8 14V8H14Z" stroke="currentColor"/><path d="M20 9 31 20 20 31 9 20Z M14 14H26V26H14Z" stroke="currentColor"/></svg></span>
+        <span class="brand-text">Modul Ziarah Taif<small>e-Buku PDF</small></span>
+      </a>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="index.html">&larr; Laman utama</a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Tukar mod gelap/cerah">
+          <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="ty-wrap">
+    <div class="container">
+      <div class="ty-card">
+        <div class="ty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+        </div>
+        <span class="eyebrow">Bayaran diterima</span>
+        <h1>Terima kasih atas tempahan anda</h1>
+        <p class="ty-lead">Jazakallahu khairan kerana mendapatkan e-buku <strong>Modul Ziarah Taif</strong> (<span data-price>RM19.90</span>). Bayaran anda melalui CHIP telah direkodkan.</p>
+
+        <ol class="ty-steps">
+          <li><div><b>Semak e-mel anda</b><span>Resit rasmi CHIP akan dihantar ke e-mel yang anda masukkan semasa pembayaran.</span></div></li>
+          <li><div><b>Penghantaran PDF peribadi</b><span>Salinan PDF yang dienkripsi (AES-256) dan bertera nama anda akan dihantar ke e-mel anda dalam masa beberapa jam waktu bekerja. Sila semak juga folder <em>Spam</em> atau <em>Promotions</em>.</span></div></li>
+          <li><div><b>Kata laluan berasingan</b><span>Kata laluan untuk membuka PDF akan dihantar secara berasingan demi keselamatan salinan anda.</span></div></li>
+        </ol>
+
+        <div class="ty-actions">
+          <a class="btn btn-primary" href="panduan-pembeli.html">Lihat panduan buka PDF</a>
+          <a class="btn btn-ghost" id="waConfirm" href="#" target="_blank" rel="noopener" hidden>WhatsApp penerbit</a>
+          <a class="btn btn-ghost" href="index.html">Kembali ke laman utama</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot-grid">
+      <div><strong>Modul Ziarah Taif</strong><br>Menjejak Luka, Doa &amp; Hidayah di Bumi Thaqif<br>eISBN 978-629-93490-0-6</div>
+      <div class="foot-links"><a href="index.html">Laman utama</a><a href="panduan-pembeli.html">Panduan Pembeli</a><a href="terma.html">Terma &amp; Privasi</a></div>
+    </div>
+    <div class="container foot-copy">&copy; 2026 Saeid Ramadhan bin Mohd Shakri dan Ahmad Muzzammil bin Mohammad Najib. Hak cipta terpelihara.</div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="pixel.js"></script>
+  <script>
+    (function () {
+      var S = window.SITE || {};
+      document.querySelectorAll('[data-price]').forEach(function (el) { el.textContent = 'RM' + Number(S.price || 19.9).toFixed(2); });
+
+      if (window.TAIF_PIXEL) {
+        window.TAIF_PIXEL.trackPurchase();
+      }
+
+      var wa = String(S.whatsapp || '').replace(/\D/g, ''), a = document.getElementById('waConfirm');
+      if (wa && a) {
+        a.hidden = false;
+        a.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent('Salam, saya baru selesai membuat bayaran untuk e-buku Modul Ziarah Taif melalui CHIP.');
+      }
+
+      document.getElementById('themeToggle').addEventListener('click', function () {
+        var d = document.documentElement, dark = d.dataset.theme ? d.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        d.dataset.theme = dark ? 'light' : 'dark';
+        try { localStorage.setItem('taif-theme', d.dataset.theme); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
