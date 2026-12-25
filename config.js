@@ -2,7 +2,7 @@
 window.SITE = {
   // 1. Pautan CHIP Payment Link (cth: "https://gate.chip-in.asia/p/xxxxx")
   //    Tetapkan Custom Redirect URL di CHIP kepada:
-  //    https://sramadhan99-crypto.github.io/modul-ziarah-taif/terima-kasih.html
+  //    https://modul-ziarah-taif.pages.dev/terima-kasih.html
   //    Apabila diisi, butang Tempah dan panduan automatik bertukar ke CHIP.
   chipUrl: "",
 
