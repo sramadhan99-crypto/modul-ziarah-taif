@@ -99,12 +99,21 @@
     }
 
     orderBtn.addEventListener('click', function () {
-      if (window.TAIF_PIXEL) window.TAIF_PIXEL.track('InitiateCheckout');
+      if (!window.TAIF_PIXEL) return;
+      if (chipUrl) window.TAIF_PIXEL.markCheckout();
+      window.TAIF_PIXEL.track('InitiateCheckout');
     });
   }
 
   /* ---- Meta Pixel: ViewContent pada laman utama ---- */
   if (window.TAIF_PIXEL) window.TAIF_PIXEL.track('ViewContent');
+
+  /* ---- Meta Pixel: sampel percuma dibuka atau dimuat turun ---- */
+  $$('a[href$="SAMPEL_PERCUMA.pdf"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (window.TAIF_PIXEL) window.TAIF_PIXEL.track('BacaSampel', null, true);
+    });
+  });
 
   var wa = String(S.whatsapp || '').replace(/\D/g, ''), note = $('#contactNote');
   if (wa && note) {
